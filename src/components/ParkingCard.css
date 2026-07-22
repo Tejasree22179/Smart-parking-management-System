@@ -1,0 +1,18 @@
+.parking-card {
+  width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px;
+  text-align: center;
+  background-color: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.parking-card h3 {
+  margin-bottom: 10px;
+}
+
+.parking-card p {
+  margin-bottom: 15px;
+}

@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+    background:#F4F6F9;
+
+}
+
+
+
+.settings-container{
+
+    min-height:100vh;
+
+    padding:40px;
+
+    background:#F4F6F9;
+
+}
+
+
+
+.settings-container h1{
+
+    text-align:center;
+
+    color:#1F2937;
+
+    font-size:34px;
+
+    margin-bottom:35px;
+
+}
+
+
+
+
+.success-message{
+
+    background:#DCFCE7;
+
+    color:#166534;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+
+}
+
+
+
+
+.settings-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+.settings-card h2{
+
+    color:#1F2937;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+
+
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+
+.form-group label{
+
+    margin-bottom:8px;
+
+    color:#374151;
+
+    font-weight:500;
+
+}
+
+
+
+.form-group input{
+
+    padding:13px;
+
+    border:1px solid #D1D5DB;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+
+
+.form-group input:focus{
+
+    border-color:#2D6A4F;
+
+}
+
+
+
+
+.toggle-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+.toggle-box label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:16px;
+
+    color:#374151;
+
+}
+
+
+
+.toggle-box input{
+
+    width:18px;
+
+    height:18px;
+
+}
+
+
+
+
+
+.button-section{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+
+
+
+.save-setting,
+.reset-setting{
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+
+
+.save-setting{
+
+    background:#2D6A4F;
+
+}
+
+
+
+.save-setting:hover{
+
+    background:#1B4332;
+
+}
+
+
+
+
+.reset-setting{
+
+    background:#DC2626;
+
+}
+
+
+
+.reset-setting:hover{
+
+    background:#B91C1C;
+
+}
+
+
+
+
+
+@media(max-width:768px){
+
+
+.settings-container{
+
+    padding:20px;
+
+}
+
+
+.form-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.button-section{
+
+    flex-direction:column;
+
+}
+
+
+
+}

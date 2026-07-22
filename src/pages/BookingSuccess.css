@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+
+.success-container{
+
+    min-height:100vh;
+
+    background:#F4F7F9;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+
+
+.success-card{
+
+    background:white;
+
+    width:600px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.1);
+
+}
+
+
+
+
+.success-icon{
+
+    font-size:80px;
+
+    color:#16A34A;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.success-card h1{
+
+    color:#1F2937;
+
+    font-size:34px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.success-message{
+
+    color:#6B7280;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+.booking-details{
+
+    background:#F9FAFB;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    text-align:left;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.booking-details h2{
+
+    color:#1F2937;
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+}
+
+
+
+.detail-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:14px 0;
+
+    border-bottom:1px solid #E5E7EB;
+
+}
+
+
+
+.detail-row span{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:#4B5563;
+
+}
+
+
+
+.detail-row strong{
+
+    color:#1F2937;
+
+}
+
+
+
+
+
+.success-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    justify-content:center;
+
+}
+
+
+
+
+.primary-btn,
+.secondary-btn{
+
+    padding:14px 25px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+
+
+.primary-btn{
+
+    background:#2D6A4F;
+
+    color:white;
+
+}
+
+
+
+.primary-btn:hover{
+
+    background:#1B4332;
+
+}
+
+
+
+
+.secondary-btn{
+
+    background:#E5E7EB;
+
+    color:#374151;
+
+}
+
+
+
+.secondary-btn:hover{
+
+    background:#D1D5DB;
+
+}
+
+
+
+
+
+@media(max-width:650px){
+
+
+.success-container{
+
+    padding:20px;
+
+}
+
+
+.success-card{
+
+    width:100%;
+
+    padding:25px;
+
+}
+
+
+
+.success-card h1{
+
+    font-size:28px;
+
+}
+
+
+
+.success-buttons{
+
+    flex-direction:column;
+
+}
+
+
+}

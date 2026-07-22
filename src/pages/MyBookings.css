@@ -1,0 +1,49 @@
+.mybookings-container{
+    min-height:100vh;
+    background:#f4f6f9;
+    padding:40px;
+}
+
+.mybookings-container h1{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:30px;
+}
+
+.booking-table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+.booking-table th{
+    background:#2563eb;
+    color:white;
+    padding:15px;
+}
+
+.booking-table td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+.booking-table tr:hover{
+    background:#f9fafb;
+}
+
+.confirmed{
+    color:#16a34a;
+    font-weight:bold;
+}
+
+.completed{
+    color:#2563eb;
+    font-weight:bold;
+}
+
+.cancelled{
+    color:#dc2626;
+    font-weight:bold;
+}

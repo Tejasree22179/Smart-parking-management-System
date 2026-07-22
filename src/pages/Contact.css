@@ -1,0 +1,63 @@
+.contact-container{
+    min-height:100vh;
+    background:#f4f6f9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.contact-card{
+    width:700px;
+    background:#fff;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.contact-card h1{
+    text-align:center;
+    color:#2D6A4F;
+    margin-bottom:10px;
+}
+
+.contact-card p{
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+}
+
+.contact-card form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.contact-card input,
+.contact-card textarea{
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+.contact-card input:focus,
+.contact-card textarea:focus{
+    border-color:#2D6A4F;
+}
+
+.contact-card button{
+    background:#2D6A4F;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.contact-card button:hover{
+    background:#1B4332;
+}
